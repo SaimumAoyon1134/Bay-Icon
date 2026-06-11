@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&display=swap');
+@import "tailwindcss";
+
+
+:root {
+  --primary: #ffffff;
+  --secondary: #a7893f;
+  --secondary-light: #f4d98a;
+  --accent: #c9a947;
+  --background-dark: #1f1f4d;
+  --background-light: #f8f8fc;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --bg-blue: #343474;
+}
+
+@theme {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-secondary-light: var(--secondary-light);
+  --color-accent: var(--accent);
+  --color-background-dark: var(--background-dark);
+  --color-background-light: var(--background-light);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-border-primary: var(--border-color);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-bg-blue: var(--bg-blue);
+  --color-bg-primary: var(--background-light)
+}
+
+* {
+
+  font-family: 'Noto Sans', sans-serif;
+
+}
